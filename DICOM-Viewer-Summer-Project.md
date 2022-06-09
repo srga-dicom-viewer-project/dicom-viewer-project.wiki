@@ -10,7 +10,7 @@ Investigate and integrate the DICOM viewer by [LeadTools](https://www.leadtools.
 
 * Investigate other technologies to display DICOM images via the web. E.g., VTK
 
-**Timeline**: 6/9/2022 through ?/?/2022
+**Timeline**: 6/9/2022 through 8/12/2022
 
 **Goals**
 * Create web-based DICOM viewing components that we can incorporate into our product 
