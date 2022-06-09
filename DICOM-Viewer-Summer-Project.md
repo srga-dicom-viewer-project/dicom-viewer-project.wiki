@@ -12,9 +12,14 @@ Investigate and integrate the DICOM viewer by [LeadTools](https://www.leadtools.
 
 * Investigate other technologies to display DICOM images via the web. E.g., VTK
 
-Timeline: 6/9/2022 through ?/?/2022
+**Timeline**: 6/9/2022 through ?/?/2022
+
+**Goals**
+* Create web-based DICOM viewing components that we can incorporate into our product 
+* Get exposed to software development practices (standups, code reviews, kanban/agile)
+* Get some good experience you can put on your resume 
 
 **Project Administration** 
-[*Our Kanban board (Trello)](https://trello.com/b/XyImPIjY/kanban-board)
+* [Our Kanban board (Trello)](https://trello.com/b/XyImPIjY/kanban-board)
 
  
