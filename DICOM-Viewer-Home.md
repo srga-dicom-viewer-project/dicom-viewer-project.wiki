@@ -47,8 +47,8 @@
 
 - As a doctor, I want to change the brightness and contrast of the slices I am looking at. Why? This helps see features in the images that are otherwise difficult to spot.
 
-(Spikes) 
+**Spikes**
 
 - Download medical imaging viewers and do a show and tell of features. 
      - Notes 
-          - E.g., Slicer, 
+          - E.g., Slicer, Microdicom
