@@ -52,3 +52,14 @@
 - Download medical imaging viewers and do a show and tell of features. 
      - Notes 
           - E.g., Slicer, Microdicom
+
+# Story Points 
+
+| Points | Size | Description |
+|--|--|--|
+| 1  | xtra small | Basic item. No risk. Syntax error. Small Fix. You know what needs to get done to fix  |
+| 2  | small      | Slighly riskier. Could be a small add-on to a feature. Some risk. Don't expect it to take long |
+| 3  | medium  	| "Normal task". Creating a basic feature. Has moving parts. Many acceptance criteria. |
+| 5  | large 		| Big task, more like a section that can be broken down. E.g., creating a login sign up. Many more moving parts that can be broken down into  |
+| 8  | xtra large | Entire applicaition or part but it's more known. Lots of risk. "String of sections" |
+| 13 | xxlarge    | Entire application. Very complicated lots of risk. |
