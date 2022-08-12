@@ -28,6 +28,8 @@ In `server` is where all the express and back-end application is. Uploading to A
 * LeadTools cannot take a DICOM file, instead the DICOM file has to be converted to a `png` in order for LeadTools to display it and the image information needs to be put through LeadTools so that it can understand it
   * This is because LeadTools is meant to work with a web service, but we did not set one up so our implementation is a bit weird 
 * The branches that use Cornerstone need the `--force` flag for installing and adding packages because there is a conflict with `react-cornerstone-viewport`
+* If the build ever hands try adding a `--no-source-maps` flag
+* Parcel is used for compiling
 
 # .env Explained
 #### `REACT_APP_VALID_EMAIL`
