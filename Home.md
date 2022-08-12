@@ -1,16 +1,16 @@
 # Branches
 There are multiple branches in which different technologies are used. The branches are ordered from oldest to newest in this list.
 
-### main
+## main
 The `main` branch uses [Cornerstone](https://github.com/cornerstonejs/react-cornerstone-viewport) as the viewer. Users can upload zips of DICOMs or individual DICOMs to the viewer and upload them. They will be uploaded to the connected AWS bucket by the server part of the application. Brightness/ contrast is left click, pan is middle click, zoom is right click, and use scroll or click on the files to go through them.
 
-### leadtools
+## leadtools
 The `leadtools` branch uses [LeadTools](https://www.leadtools.com/sdk/medical/medical-viewer) as the viewer. It has the same features as the main branch. This branch when uploading files converts them from DICOM to `png` for LeadTools. Brightness/ contrast is left click, zoom is middle click, pan is right click, and use scroll or click on the files to go through them.
 
-### vtk
+## vtk
 The `vtk` branch uses [VTK](https://github.com/OHIF/react-vtkjs-viewport) as the viewer. This is the messiest repository and does not work. We attempted to display DICOMs in 3D but, we were unsuccessful because nothing would end up rendering.
 
-### combined
+## combined
 The `combined` branch uses both viewers from the `leadtools` and `main` branches. You can choose between using either technology on the login page. This branch is the newest and the best.
 
 # General File Structure
